@@ -13,10 +13,10 @@
     "less": "^4.3.0"
   },
   "dependencies": {
-    "@fontsource/red-hat-display": "^5.2.5",
-    "@fontsource/red-hat-mono": "^5.2.5",
-    "@fontsource/red-hat-text": "^5.2.5",
-    "@fontsource/roboto": "^5.2.5",
+    "@fontsource/red-hat-display": "^6.0.0",
+    "@fontsource/red-hat-mono": "^6.0.0",
+    "@fontsource/red-hat-text": "^6.0.0",
+    "@fontsource/roboto": "^6.0.0",
     "bootstrap-icons": "^1.13.1"
   }
 }
