@@ -1,5 +1,5 @@
 baseurl = "/"
-languageCode = "en"
+locale = "en"
 title = "NT docs"
 theme = "docs"
 copyright = "&copy; 2025 <a href=\"https://northern.tech\">Northern.tech</a> AS"
